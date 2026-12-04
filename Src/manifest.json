@@ -17,8 +17,7 @@
             "all_frames": false,
             "js": ["content-script.js"]
         }
-    ], 
-    "host_permissions": ["https://stackoverflow.com/*"],
+    ],
     "web_accessible_resources": [
         {
             "resources": ["contentscript.css"],

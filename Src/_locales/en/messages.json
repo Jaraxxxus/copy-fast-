@@ -1,10 +1,19 @@
 {
-    "name" : {
+    "name": {
         "message": "SO Copyfaster",
         "description": "extension name"
     },
     "description": {
         "message": "Copy faster from StackOverflow",
         "description": "extension description"
+    },
+    "copy": {
+        "message": "Copy"
+    },
+    "copied": {
+        "message": "Copied"
+    },
+    "copyFailed": {
+        "message": "Copy failed"
     }
 }
